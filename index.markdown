@@ -503,26 +503,26 @@ from <strong>CO₂ storage</strong> to <strong>underground hydrogen storage</str
 
 <div class="iscue-success-badge">
   <div class="iscue-success-dot"></div>
-  Successfully Completed
+  Three Awards
 </div>
 
-<h3>🇻🇳 Vietnam–Korea CCUS Workshop</h3>
+<h3>🏆 2026 Fall Joint Conference (KSMER)</h3>
 
 <p style="margin:0 0 8px 0;">
-<strong>Joint CCUS Research Workshop · Vietnam &amp; Korea</strong>
+<strong>11 Inha presentations · 3 awards · High1 Resort</strong>
 </p>
 
 <p style="font-size:13px; line-height:1.55; opacity:0.93; margin:0;">
-An afternoon of CCS research exchange in Songdo — an invited lecture from the Geological Survey of Canada and eight research talks from HCMUT, KIGAM, and Korean universities.
+Best Poster Presentation (Jihye Jeong), Best Oral Presentation (Jinwoo Eo) and the KSMER Journal Best Paper Award (Donghee Kim) at the 2026 추계자원연합학술대회 — four oral talks, four posters and three special-session presentations.
 </p>
 
 <div>
-<span class="iscue-chip">✅ October 20, 2026</span>
-<span class="iscue-chip">📍 Orakai Songdo Park Hotel</span>
+<span class="iscue-chip">✅ November 4–6, 2026</span>
+<span class="iscue-chip">📍 High1 Resort, Gangwon</span>
 </div>
 
-<a class="iscue-btn" href="/jekyll/update/2026/10/01/Vietnam-Korea-CCUS-Workshop.html">
-See the Program →
+<a class="iscue-btn" href="/jekyll/update/2026/11/06/KSMER-Fall-2026.html">
+Read the Story →
 </a>
 
 </div>

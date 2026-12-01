@@ -1,0 +1,310 @@
+---
+layout: post
+title: "CURE at the 2026 Fall Joint Conference — Eleven Presentations, Three Awards"
+date: 2026-11-06 18:00:00 +0900
+categories: jekyll update
+---
+
+<style>
+.post-hero{background:linear-gradient(135deg,#002F6C,#005BAC,#1565C0,#003E82);background-size:300% 300%;animation:gradShift 14s ease infinite;color:white;padding:52px 40px;border-radius:18px;margin-bottom:36px;box-shadow:0 20px 48px rgba(0,0,0,0.20);position:relative;overflow:hidden;}
+.post-hero::before{content:"";position:absolute;top:-50px;right:-50px;width:200px;height:200px;background:rgba(255,255,255,0.06);border-radius:50%;}
+@keyframes gradShift{0%{background-position:0% 50%;}50%{background-position:100% 50%;}100%{background-position:0% 50%;}}
+.post-hero h2{margin:0 0 10px 0;font-size:28px;font-weight:800;position:relative;z-index:1;}
+.post-hero p{margin:0;font-size:15px;line-height:1.7;opacity:0.92;max-width:800px;position:relative;z-index:1;}
+.post-chips{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px;position:relative;z-index:1;}
+.post-chip{background:rgba(255,255,255,0.18);border:1px solid rgba(255,255,255,0.25);padding:7px 16px;border-radius:999px;font-size:13px;font-weight:600;}
+.data-flow{height:2px;background:linear-gradient(90deg,transparent,#005BAC,transparent);background-size:200% 100%;animation:dataFlow 4s linear infinite;margin:32px 0;}
+@keyframes dataFlow{0%{background-position:200% 0;}100%{background-position:-200% 0;}}
+.photo-featured{border-radius:16px;overflow:hidden;box-shadow:0 16px 40px rgba(0,0,0,0.18);margin:28px 0;}
+.photo-featured img{width:100%;display:block;transition:transform .4s ease;}
+.photo-featured:hover img{transform:scale(1.02);}
+.photo-caption{background:#f7f9fc;padding:14px 20px;font-size:13px;color:#555;font-style:italic;border-top:1px solid #e4eaf2;}
+.sec-head{display:flex;align-items:center;gap:12px;margin:36px 0 18px 0;}
+.sec-num{flex:0 0 auto;width:34px;height:34px;border-radius:9px;background:#005BAC;color:white;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:800;}
+.sec-head h3{margin:0;font-size:20px;font-weight:800;color:#111;}
+/* stats strip */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:26px 0;}
+.stat{background:white;border:1px solid #e4eaf2;border-radius:14px;padding:18px 14px;text-align:center;box-shadow:0 6px 20px rgba(0,0,0,0.06);}
+.stat-n{font-size:30px;font-weight:900;color:#005BAC;line-height:1;margin:0 0 6px 0;}
+.stat-l{font-size:12.5px;color:#555;margin:0;font-weight:600;letter-spacing:0.3px;}
+/* awards */
+.award-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:26px 0;}
+.award{position:relative;background:linear-gradient(160deg,#fffbe6,#fff4c2);border:1px solid #f3dd7a;border-radius:16px;padding:24px 22px 22px 22px;box-shadow:0 10px 28px rgba(201,160,0,0.14);overflow:hidden;}
+.award::after{content:"🏆";position:absolute;right:-6px;bottom:-14px;font-size:84px;opacity:0.10;}
+.award-type{display:inline-block;background:#c9a000;color:white;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:0.8px;padding:4px 10px;border-radius:6px;margin-bottom:12px;}
+.award-name{font-size:19px;font-weight:900;color:#111;margin:0 0 4px 0;}
+.award-kr{font-size:12.5px;color:#7a5c00;font-weight:700;margin:0 0 10px 0;}
+.award-work{font-size:13px;color:#444;line-height:1.65;margin:0;position:relative;z-index:1;}
+/* presentation cards */
+.pres-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:24px 0;}
+.pres-card{background:white;border-radius:14px;box-shadow:0 8px 26px rgba(0,0,0,0.09);padding:20px 22px;border-left:5px solid #005BAC;position:relative;}
+.pres-card.won{border-left-color:#c9a000;background:linear-gradient(160deg,#fffdf3,#ffffff);}
+.pres-card.other{border-left-color:#8fa8c8;}
+.pres-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px;}
+.pres-type{display:inline-block;background:#e8f0fb;color:#005BAC;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.8px;padding:4px 10px;border-radius:6px;}
+.pres-type.poster{background:#eef7ee;color:#2e7d32;}
+.pres-type.special{background:#f3eefb;color:#6a3fb5;}
+.pres-code{font-size:11px;color:#8a94a6;font-weight:700;letter-spacing:0.5px;}
+.pres-badge{margin-left:auto;background:#c9a000;color:white;font-size:11px;font-weight:800;padding:4px 10px;border-radius:999px;}
+.pres-title{font-size:15px;font-weight:800;color:#111;margin:0 0 6px 0;line-height:1.45;}
+.pres-kr{font-size:12.5px;color:#666;margin:0 0 9px 0;line-height:1.5;}
+.pres-authors{font-size:13px;color:#555;line-height:1.65;margin:0;}
+.pres-authors b{color:#111;}
+.pres-session{font-size:12px;color:#8a94a6;margin:8px 0 0 0;}
+.pres-photo{border-radius:10px;overflow:hidden;margin:0 0 14px 0;}
+.pres-photo img{width:100%;height:230px;object-fit:cover;display:block;}
+/* photo grid */
+.photo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:28px 0;}
+.photo-grid-item{border-radius:14px;overflow:hidden;box-shadow:0 8px 24px rgba(0,0,0,0.12);background:#f7f9fc;}
+.photo-grid-item img{width:100%;height:260px;object-fit:cover;display:block;transition:transform .3s ease;}
+.photo-grid-item:hover img{transform:scale(1.04);}
+.photo-grid-item.tall img{height:360px;}
+/* fun callout */
+.fun{display:grid;grid-template-columns:1fr 240px;gap:22px;align-items:center;background:linear-gradient(135deg,#f4f9ff,#eaf2fc);border-left:5px solid #005BAC;border-radius:14px;padding:22px 26px;margin:28px 0;}
+.fun h4{margin:0 0 10px 0;font-size:16px;font-weight:800;color:#002F6C;}
+.fun p{margin:0;font-size:14px;line-height:1.75;color:#333;}
+.fun img{width:100%;border-radius:12px;display:block;box-shadow:0 10px 26px rgba(0,0,0,0.15);}
+.callout{background:linear-gradient(135deg,#f4f9ff,#eaf2fc);border-left:5px solid #005BAC;border-radius:12px;padding:22px 26px;margin:26px 0;}
+.callout h4{margin:0 0 10px 0;font-size:16px;font-weight:800;color:#002F6C;}
+.callout p{margin:0;font-size:14px;line-height:1.75;color:#333;}
+.closing{background:linear-gradient(135deg,#002F6C,#005BAC);color:white;border-radius:16px;padding:34px 32px;margin:34px 0 8px 0;text-align:center;}
+.closing p{margin:0 auto;font-size:15px;line-height:1.8;opacity:0.95;max-width:720px;}
+@media(max-width:860px){
+  .award-grid{grid-template-columns:1fr;}
+  .pres-grid{grid-template-columns:1fr;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .fun{grid-template-columns:1fr;}
+  .fun img{max-width:260px;margin:0 auto;}
+}
+@media(max-width:700px){
+  .post-hero{padding:36px 22px;}.post-hero h2{font-size:22px;}
+}
+@media(prefers-reduced-motion:reduce){
+  .post-hero,.data-flow{animation:none;}
+  .photo-featured img,.photo-grid-item img{transition:none;}
+}
+</style>
+
+
+<div class="post-hero">
+<h2>CURE at the 2026 Fall Joint Conference 🏆</h2>
+<p>
+Inha University brought eleven presentations to the 2026 Fall Joint Conference of
+KSMER · KSRM · KSPE (2026 추계자원연합학술대회) at High1 Resort in Gangwon — four oral
+talks, four posters and three special-session presentations — and came home with three
+awards: best poster presentation, best oral presentation, and the society's journal
+best-paper award.
+</p>
+<div class="post-chips">
+  <span class="post-chip">📅 November 4–6, 2026</span>
+  <span class="post-chip">📍 High1 Resort Grand Hotel, Gangwon</span>
+  <span class="post-chip">🎤 11 Inha presentations</span>
+  <span class="post-chip">🏆 3 awards</span>
+</div>
+</div>
+
+<div class="photo-featured">
+  <img src="https://raw.githubusercontent.com/PetroInha/petroinha.github.io/main/_images/20261105_KSMER_6.jpg" alt="Presenting at the podium of the 2026 Fall Joint Conference of KSMER, KSRM and KSPE, High1 Resort">
+  <div class="photo-caption">At the podium — 2026 Fall Joint Conference of KSMER · KSRM · KSPE, High1 Resort Grand Hotel, November 2026</div>
+</div>
+
+<div class="stats">
+  <div class="stat"><p class="stat-n">11</p><p class="stat-l">Inha presentations</p></div>
+  <div class="stat"><p class="stat-n">4 · 4 · 3</p><p class="stat-l">Oral · Poster · Special</p></div>
+  <div class="stat"><p class="stat-n">3</p><p class="stat-l">Awards</p></div>
+  <div class="stat"><p class="stat-n">153</p><p class="stat-l">Contributed presentations overall</p></div>
+</div>
+
+<div class="data-flow"></div>
+
+The fall joint conference is the one meeting each year where the whole Korean subsurface
+community — petroleum, rock mechanics, mining, geophysics, CCUS and hydrogen — sits in the
+same building. This year it ran from Thursday to Friday at High1, with the oral sessions
+packed into one long Thursday afternoon, posters up through Friday noon, and two special
+sessions on Friday morning. CURE students presented in the Petroleum Engineering and
+CCUS &amp; Hydrogen sessions, in the poster hall, and in both the unconventional-oil and the
+cross-border CCS special sessions.
+
+<div class="sec-head">
+  <div class="sec-num">01</div>
+  <h3>Three awards</h3>
+</div>
+
+<div class="award-grid">
+  <div class="award">
+    <div class="award-type">Best Poster Presentation</div>
+    <p class="award-name">Jihye Jeong</p>
+    <p class="award-kr">정지혜 · 포스터발표 우수상</p>
+    <p class="award-work">Evaluating the Effects of Velocity-dependent Relative Permeability on Storage in Saline Aquifers (PO-CH09)</p>
+  </div>
+  <div class="award">
+    <div class="award-type">Best Oral Presentation</div>
+    <p class="award-name">Jinwoo Eo</p>
+    <p class="award-kr">어진우 · 구두발표 우수상</p>
+    <p class="award-work">Spatially Conditioned Patch Diffusion Model for Scalable 3D Digital Rock Generation (PE03)</p>
+  </div>
+  <div class="award">
+    <div class="award-type">Journal Best Paper</div>
+    <p class="award-name">Donghee Kim</p>
+    <p class="award-kr">김동희 · 자원공학회지 우수논문상</p>
+    <p class="award-work">Best Paper Award of the <em>Journal of the Korean Society of Mineral and Energy Resources Engineers</em> (한국자원공학회지)</p>
+  </div>
+</div>
+
+Three different kinds of recognition, which is the nice part. A poster award rewards
+the conversation at the board; an oral award rewards fifteen minutes of clarity on a
+stage; a journal best-paper award rewards work that survived review and a year in print.
+Jihye, Jinwoo and Donghee are also co-authors on each other's presentations — the
+digital-rock and CO₂-storage lines of work in the lab are built by the same small group.
+
+<div class="sec-head">
+  <div class="sec-num">02</div>
+  <h3>Oral sessions · Thursday, November 5</h3>
+</div>
+
+<div class="pres-grid">
+  <div class="pres-card won">
+    <div class="pres-photo"><img src="https://raw.githubusercontent.com/PetroInha/petroinha.github.io/main/_images/20261105_KSMER_1.jpg" alt="Oral presentation in the Petroleum Engineering session"></div>
+    <div class="pres-top"><span class="pres-type">Oral</span><span class="pres-code">PE03 · Petroleum Engineering</span><span class="pres-badge">🏆 Best Oral</span></div>
+    <p class="pres-title">Spatially Conditioned Patch Diffusion Model for Scalable 3D Digital Rock Generation</p>
+    <p class="pres-kr">고확장성 3D 디지털 암석 생성을 위한 공간 조건 기반의 패치 확산 모델</p>
+    <p class="pres-authors"><b>Jinwoo Eo</b>, Eunsil Park (SLB D&amp;I), Donghee Kim, Minhee Lee (GeoLab), Youngseuk Kim (Kongju Nat'l Univ.), Kyungbook Lee (Kongju Nat'l Univ.), Jaehun Cho, Honggeun Jo*</p>
+    <p class="pres-session">Convention Hall W · 14:10–14:25</p>
+  </div>
+  <div class="pres-card">
+    <div class="pres-photo"><img src="https://raw.githubusercontent.com/PetroInha/petroinha.github.io/main/_images/20261105_KSMER_5.jpg" alt="In the audience of the Petroleum Engineering session"></div>
+    <div class="pres-top"><span class="pres-type">Oral</span><span class="pres-code">PE05 · Petroleum Engineering</span></div>
+    <p class="pres-title">Multi-Objective Optimization of SAGD Operating Conditions Based on Oil Production Forecasting Using an Attention-TCN Model</p>
+    <p class="pres-kr">Attention-TCN 기반 SAGD 오일 생산량 예측을 통한 다목적 운영 변수 최적화</p>
+    <p class="pres-authors"><b>Donghee Kim</b>, Jinwoo Eo, Jongwook Kim, Jaekyung Park, Min Kim, Jongyong Lee, Seil Ki (KNOC), Honggeun Jo*</p>
+    <p class="pres-session">Convention Hall W · 14:40–14:55</p>
+  </div>
+  <div class="pres-card">
+    <div class="pres-top"><span class="pres-type">Oral</span><span class="pres-code">CH05 · CCUS &amp; Hydrogen</span></div>
+    <p class="pres-title">Analysis of Domestic Hydrogen Supply Costs Based on Natural Gas from the United States</p>
+    <p class="pres-kr">미국 천연가스기반의 청색수소 공급망시나리오별 국내 수소공급 가격 분석</p>
+    <p class="pres-authors"><b>Inseon Yun</b>, Namhwa Kim, Hyundon Shin*</p>
+    <p class="pres-session">Convention Hall W · 16:05–16:35</p>
+  </div>
+  <div class="pres-card other">
+    <div class="pres-top"><span class="pres-type">Oral</span><span class="pres-code">GE03 · Geophysics</span></div>
+    <p class="pres-title">Verification of Distribution Reproduction in Conditional Diffusion Models: A Seismic Facies Classification Example</p>
+    <p class="pres-kr">조건부 확산모델의 학습 분포 재현성 검증과 탄성파 암상 분류 예제 적용</p>
+    <p class="pres-authors"><b>Jaehyeok Ko</b>, Sukjoon Pyun* — Inha University, geophysics group</p>
+    <p class="pres-session">Emerald · 14:10–14:25</p>
+  </div>
+</div>
+
+<div class="sec-head">
+  <div class="sec-num">03</div>
+  <h3>Special sessions</h3>
+</div>
+
+Two of the conference's five special sessions had CURE on the program: the
+unconventional-oil session on Thursday afternoon, and Friday morning's session on
+cross-border CCS — the integrated network design and safety work that sits behind any
+plan to ship Korean CO₂ to storage sites abroad.
+
+<div class="pres-grid">
+  <div class="pres-card">
+    <div class="pres-photo"><img src="https://raw.githubusercontent.com/PetroInha/petroinha.github.io/main/_images/20261105_KSMER_2.jpg" alt="Yonghoon Lee presenting ES-SAGD history matching in the unconventional oil special session"></div>
+    <div class="pres-top"><span class="pres-type special">Special</span><span class="pres-code">S1-7 · Unconventional Oil</span></div>
+    <p class="pres-title">History Matching of ES-SAGD Experiments Based on Sensitivity Analysis of Phase Equilibrium and Thermal Parameters</p>
+    <p class="pres-kr">상평형 및 열적 인자의 민감도 분석 기반 ES-SAGD 실험 히스토리매칭</p>
+    <p class="pres-authors"><b>Yonghoon Lee</b>, Youngjin Lee, Hyundon Shin*</p>
+    <p class="pres-session">비전통오일 친환경 회수 및 순환 기술 · Spade · Thu 14:00–18:00</p>
+  </div>
+  <div class="pres-card">
+    <div class="pres-photo"><img src="https://raw.githubusercontent.com/PetroInha/petroinha.github.io/main/_images/20261105_KSMER_3.jpg" alt="Jeonghwan Seol presenting the graph neural network approach to CO2 storage capacity in the cross-border CCS special session"></div>
+    <div class="pres-top"><span class="pres-type special">Special</span><span class="pres-code">S5-5 · Cross-border CCS</span></div>
+    <p class="pres-title">Development of an AI-Based Method for Evaluating CO₂ Storage Capacity by Injection Well Location in Heterogeneous Reservoirs</p>
+    <p class="pres-kr">인공지능을 활용한 불균질 저장층에서의 주입정 위치별 저장용량 평가 기법 개발</p>
+    <p class="pres-authors"><b>Jeonghwan Seol</b>, Namhwa Kim, Bop Duana Afrireksa, Kwanghyun Kim, Hyundon Shin*, Honggeun Jo</p>
+    <p class="pres-session">국경통과 CCS 실현을 위한 통합 네트워크 설계 및 안전성 확보 기술 · Sapphire · Fri 09:30–11:50</p>
+  </div>
+  <div class="pres-card">
+    <div class="pres-top"><span class="pres-type special">Special</span><span class="pres-code">S1-5 · Unconventional Oil</span></div>
+    <p class="pres-title">Methodology Study for Constructing a 3-Dimensional Static Model in a Data-Limited Area Using a Single Well</p>
+    <p class="pres-kr">단일 시추공 활용 자료가 제한된 지역 내 3차원 정적 모델 제작 방법론 연구</p>
+    <p class="pres-authors"><b>Kwanghyun Kim</b> (KIGAM / Inha), Namhwa Kim, Hyundon Shin*</p>
+    <p class="pres-session">비전통오일 친환경 회수 및 순환 기술 · Spade · Thu 14:00–18:00</p>
+  </div>
+</div>
+
+<div class="sec-head">
+  <div class="sec-num">04</div>
+  <h3>Poster hall</h3>
+</div>
+
+<div class="pres-grid">
+  <div class="pres-card won">
+    <div class="pres-top"><span class="pres-type poster">Poster</span><span class="pres-code">PO-CH09 · CCUS &amp; Hydrogen</span><span class="pres-badge">🏆 Best Poster</span></div>
+    <p class="pres-title">Evaluating the Effects of Velocity-dependent Relative Permeability on Storage in Saline Aquifers</p>
+    <p class="pres-kr">유속 기반 상대투과도를 고려한 염대수층 이산화탄소 지중저장 영향 평가</p>
+    <p class="pres-authors"><b>Jihye Jeong</b>, Donghee Kim, Jinwoo Eo, Seil Ki (KNOC), Sooryum Jo (KIGAM), Honggeun Jo*</p>
+  </div>
+  <div class="pres-card">
+    <div class="pres-top"><span class="pres-type poster">Poster</span><span class="pres-code">PO-PE03 · Petroleum Engineering</span></div>
+    <p class="pres-title">Machine Learning-Based Permeability Prediction from Digital Rock Pore Structures</p>
+    <p class="pres-kr">디지털 암석의 공극 특성 및 머신러닝 기반 투과도 예측</p>
+    <p class="pres-authors"><b>Bohui Kim</b>, Jinwoo Eo, Donghee Kim, Minhee Lee (GeoLab), Youngseuk Kim, Kyungbook Lee (Kongju Nat'l Univ.), Honggeun Jo*</p>
+  </div>
+  <div class="pres-card">
+    <div class="pres-top"><span class="pres-type poster">Poster</span><span class="pres-code">PO-CH01 · CCUS &amp; Hydrogen</span></div>
+    <p class="pres-title">Analysis of Cumulative CO₂ Injection According to Injection Shut-in Constraints in GCS Simulation</p>
+    <p class="pres-kr">탄소지중저장평가 시뮬레이션에서 주입 중단 조건에 따른 누적 CO2 주입량 비교 분석</p>
+    <p class="pres-authors"><b>Shinae Cho</b>, Jeonghwan Seol, Hyundon Shin*</p>
+  </div>
+  <div class="pres-card other">
+    <div class="pres-top"><span class="pres-type poster">Poster</span><span class="pres-code">PO-GE07 · Geophysics</span></div>
+    <p class="pres-title">Development of Post-Processing Techniques for Integrating Deep Learning-Based Fault Detection Results with Commercial Software</p>
+    <p class="pres-kr">딥러닝 기반 단층 해석 결과의 상용 소프트웨어 연동을 위한 후처리 기법 개발</p>
+    <p class="pres-authors"><b>Hojin Kang</b>, Sukjoon Pyun* — Inha University, geophysics group</p>
+  </div>
+</div>
+
+<div class="callout">
+<h4>🧩 One research program, eleven angles</h4>
+<p>
+Read the titles together and the lab's program is visible. Digital rock generation
+(PE03) feeds permeability prediction (PO-PE03), which feeds the storage-physics questions
+in the saline-aquifer work (PO-CH09, PO-CH01, S5-5). On the other side of the lab, the
+SAGD line runs from laboratory ES-SAGD history matching (S1-7) through field-scale
+operating optimization with KNOC data (PE05) to static modeling for data-poor acreage
+(S1-5) — with the blue-hydrogen supply-chain economics (CH05) asking what all of it is
+ultimately for.
+</p>
+</div>
+
+<div class="sec-head">
+  <div class="sec-num">05</div>
+  <h3>Around the sessions</h3>
+</div>
+
+<div class="photo-grid">
+  <div class="photo-grid-item"><img src="https://raw.githubusercontent.com/PetroInha/petroinha.github.io/main/_images/20261105_KSMER_4.jpg" alt="CURE member following a session"></div>
+  <div class="photo-grid-item"><img src="https://raw.githubusercontent.com/PetroInha/petroinha.github.io/main/_images/20261105_KSMER_7.jpg" alt="CURE member following a session"></div>
+  <div class="photo-grid-item"><img src="https://raw.githubusercontent.com/PetroInha/petroinha.github.io/main/_images/20261105_KSMER_5.jpg" alt="CURE member in the audience"></div>
+</div>
+
+<div class="fun">
+  <div>
+    <h4>🎁 And the raffle went to…</h4>
+    <p>
+    The Thursday-evening 간친회 (banquet) closes with a prize draw, and this year the
+    first prize — a pair of Ray-Ban Meta smart glasses — went to Prof. Honggeun Jo. The
+    students maintain that the lab's luck should have been spent on the awards instead;
+    the lab got both, so no one is complaining. Expect the glasses to show up in a
+    field-trip post.
+    </p>
+  </div>
+  <img src="https://raw.githubusercontent.com/PetroInha/petroinha.github.io/main/_images/20261105_KSMER_8.jpg" alt="Prof. Honggeun Jo receiving the first prize of the banquet raffle, Ray-Ban Meta smart glasses">
+</div>
+
+<div class="closing">
+<p>
+Congratulations to Jihye Jeong, Jinwoo Eo and Donghee Kim on their awards, and to
+every student who presented. Eleven presentations and three awards in two days is a
+good week — and a good reason to aim higher next fall. 🏆
+</p>
+</div>
