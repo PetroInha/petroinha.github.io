@@ -142,7 +142,7 @@ transform:translateY(-2px);
 
 .highlights-grid{
 display:grid;
-grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+grid-template-columns:1fr 1fr;
 gap:16px;
 margin-top:14px;
 }
@@ -610,12 +610,6 @@ Read the Story →
     <div class="hl-tag">🏆 Conference · November 2026</div>
     <p class="hl-title">Three Awards at the 2026 Fall Joint Conference (KSMER)</p>
     <p class="hl-sub">High1 Resort · 11 Inha presentations · Best Poster (Jihye Jeong) · Best Oral (Jinwoo Eo) · Journal Best Paper (Donghee Kim)</p>
-  </a>
-
-  <a class="hl-card" href="/jekyll/update/2026/10/01/Vietnam-Korea-CCUS-Workshop.html">
-    <div class="hl-tag">🇻🇳 Workshop · October 2026</div>
-    <p class="hl-title">Vietnam–Korea Joint CCUS Research Workshop</p>
-    <p class="hl-sub">Orakai Songdo Park Hotel · Invited lecture from the Geological Survey of Canada · Eight talks from HCMUT, KIGAM &amp; Korean universities</p>
   </a>
 
 </div>
