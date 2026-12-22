@@ -80,12 +80,15 @@ em{color:#444;}
 <div class="year-header">
   <span class="year-badge new">2026</span>
   <div class="year-line"></div>
-  <span class="year-count">14 journal · 5 conference</span>
+  <span class="year-count">17 journal · 5 conference</span>
 </div>
 
 <div class="section-label">Journal Articles</div>
 <ol class="pub-list">
-  <li><pi>Jo, H.</pi>, Park, E., &amp; Ahn, S. (2026). From a Single Geological Interpretation to History Matching: A SinGAN–ES-MDA Framework for CO₂ Storage in Channelized Aquifers. <em>Geoenergy Science and Engineering</em>, 214709.</li>
+  <li>Jo, S., Min, B., <pi>Jo, H.</pi>, &amp; Kim, T. W. (2026). Adaptive multi-well injection scheduling for geological CO₂ storage in a field-scale depleted gas reservoir using deep reinforcement learning. <em>Journal of Rock Mechanics and Geotechnical Engineering</em>.</li>
+  <li>Mabadeje, A. O., Hernandez-Mejia, J. L., <pi>Jo, H.</pi>, Salazar, J. J., &amp; Pyrcz, M. J. (2026). Outlier detection via latent space and probabilistic boundaries: A convex hull approach. <em>Mathematical Geosciences</em>.</li>
+  <li>Ahn, S., <pi>Jo, H.</pi>, Kwon, J., Park, G., &amp; Lee, S. (2026). Uncertainty-Aware Mineral Prospectivity Mapping with Positive-Unlabeled Learning and Conformal Calibration: Ni Mineralization in the Yilgarn Craton. <em>Natural Resources Research</em>.</li>
+  <li><pi>Jo, H.</pi>, Park, E., &amp; Ahn, S. (2026). From a Single Geological Interpretation to History Matching: A SinGAN–ES-MDA Framework for CO₂ Storage in Channelized Aquifers. <em>Geoenergy Science and Engineering</em>, 267, 214709.</li>
   <li>Park, E., Kim, H., <pi>Jo, H.</pi>, &amp; Pyrcz, M. J. (2026). Multi-Scale Joint Deformation–BHP Data Assimilation for CO₂ Storage Reservoir Characterization Using ES-MDA. <em>IEEE Transactions on Geoscience and Remote Sensing</em>.</li>
   <li>Merzoug, A., <pi>Jo, H.</pi>, &amp; Pyrcz, M. J. (2026). Generalized Conditioning of Generative Artificial Intelligence for History Matching Subsurface Models. <em>Mathematical Geosciences</em>, 58(2), 313–346.</li>
   <li>Chacon-Buitrago, N., Laugier, F. J., <pi>Jo, H.</pi>, &amp; Pyrcz, M. J. (2026). GeoRulesLobePy: A Markov chain-based approach for rule-based deepwater lobe training images in subsurface modeling. <em>AAPG Bulletin</em>.</li>

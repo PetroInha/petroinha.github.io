@@ -606,16 +606,16 @@ Read the Story →
     <p class="hl-sub">Hongdae, Seoul · Student results in the morning · Four invited talks on caprocks, thrust folds &amp; the Ulleung Basin</p>
   </a>
 
-  <a class="hl-card" href="/jekyll/update/2026/08/27/2nd-Inha-Waseda-Joint-Research-Workshop.html">
-    <div class="hl-tag">🌏 Workshop · August 2026</div>
-    <p class="hl-title">2nd Inha × Waseda Joint Research Workshop</p>
-    <p class="hl-sub">Waseda University, Tokyo · The reciprocal edition · Prof. Hashimoto &amp; Prof. Shin</p>
+  <a class="hl-card" href="/jekyll/update/2026/11/06/KSMER-Fall-2026.html">
+    <div class="hl-tag">🏆 Conference · November 2026</div>
+    <p class="hl-title">Three Awards at the 2026 Fall Joint Conference (KSMER)</p>
+    <p class="hl-sub">High1 Resort · 11 Inha presentations · Best Poster (Jihye Jeong) · Best Oral (Jinwoo Eo) · Journal Best Paper (Donghee Kim)</p>
   </a>
 
-  <a class="hl-card" href="/jekyll/update/2026/08/21/Summer-2026-Graduation.html">
-    <div class="hl-tag">🎓 Graduation · August 2026</div>
-    <p class="hl-title">Two M.S. Graduates: Eunsil Park &amp; Yongjin Lee</p>
-    <p class="hl-sub">Eunsil joins SLB · Yongjin continues to his Ph.D. · Congratulations!</p>
+  <a class="hl-card" href="/jekyll/update/2026/10/01/Vietnam-Korea-CCUS-Workshop.html">
+    <div class="hl-tag">🇻🇳 Workshop · October 2026</div>
+    <p class="hl-title">Vietnam–Korea Joint CCUS Research Workshop</p>
+    <p class="hl-sub">Orakai Songdo Park Hotel · Invited lecture from the Geological Survey of Canada · Eight talks from HCMUT, KIGAM &amp; Korean universities</p>
   </a>
 
 </div>
