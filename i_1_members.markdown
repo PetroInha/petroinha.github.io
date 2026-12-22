@@ -276,6 +276,19 @@ permalink: /Members/
   </div>
 </div>
 
+<div class="member-card">
+  <img class="member-photo" src="https://raw.githubusercontent.com/PetroInha/petroinha.github.io/main/_images/_inseon.jpg" alt="윤인선">
+  <span class="member-badge badge-ms">M.S.</span>
+  <div class="member-body">
+    <div class="member-name">윤인선</div>
+    <div class="member-degree">M.S. (2026~)</div>
+    <div class="member-topics">
+      <span class="member-topic">Blue Hydrogen</span>
+      <span class="member-topic">Supply Chain Economics</span>
+    </div>
+  </div>
+</div>
+
 </div>
 
 
