@@ -142,7 +142,7 @@ transform:translateY(-2px);
 
 .highlights-grid{
 display:grid;
-grid-template-columns:1fr 1fr;
+grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
 gap:16px;
 margin-top:14px;
 }
@@ -599,6 +599,12 @@ Read the Story →
 <h2>📰 <span style="color:#005BAC;"><strong>Recent Highlights</strong></span></h2>
 
 <div class="highlights-grid">
+
+  <a class="hl-card" href="/jekyll/update/2026/12/21/Winter-2026-CCS-Unconventional-Oil-Workshop.html">
+    <div class="hl-tag">🧊 Workshop · December 2026</div>
+    <p class="hl-title">Winter 2026 CCS–Unconventional Oil Modeling Workshop</p>
+    <p class="hl-sub">Hongdae, Seoul · Student results in the morning · Four invited talks on caprocks, thrust folds &amp; the Ulleung Basin</p>
+  </a>
 
   <a class="hl-card" href="/jekyll/update/2026/08/27/2nd-Inha-Waseda-Joint-Research-Workshop.html">
     <div class="hl-tag">🌏 Workshop · August 2026</div>
