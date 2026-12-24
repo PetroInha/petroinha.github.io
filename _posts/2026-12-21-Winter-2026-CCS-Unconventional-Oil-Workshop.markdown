@@ -45,7 +45,7 @@ categories: jekyll update
 .ag-block.break .ag-body{display:flex;align-items:center;font-size:13.5px;color:#777;font-style:italic;}
 .ag-block.break .ag-time{color:#8a94a6;}
 /* guests */
-.guest-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:24px 0;}
+.guest-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:24px 0;}
 .guest{background:white;border-radius:12px;box-shadow:0 8px 22px rgba(0,0,0,0.08);padding:18px 16px;border-top:4px solid #005BAC;}
 .guest-name{font-size:15px;font-weight:800;color:#111;margin:0 0 3px 0;}
 .guest-aff{font-size:12.5px;color:#555;margin:0 0 8px 0;line-height:1.5;}
@@ -78,16 +78,15 @@ categories: jekyll update
 <h2>Winter 2026 CCS–Unconventional Oil Modeling Workshop 🧊</h2>
 <p>
 A full-day workshop in Seoul to close out 2026: the lab's undergraduate researchers
-presented their results in the morning, and four invited guests — from the Ministry of
-Trade and Industry, Yonsei, Dong-A and Chungbuk — took the afternoon, from
-caprock characterization and thrust-fold seismic interpretation to the sedimentary
+presented their results in the morning, and three invited guests — from Yonsei, Dong-A
+and Chungbuk — took the afternoon, from caprock characterization and thrust-fold seismic interpretation to the sedimentary
 controls of the Ulleung Basin.
 </p>
 <div class="post-chips">
   <span class="post-chip">📅 December 21, 2026</span>
   <span class="post-chip">📍 Holiday Inn Express Seoul Hongdae, 8F</span>
   <span class="post-chip">🌱 CCS · Unconventional Oil · Reservoir Modeling</span>
-  <span class="post-chip">👥 Inha + 4 invited speakers</span>
+  <span class="post-chip">👥 Inha + 3 invited speakers</span>
 </div>
 </div>
 
@@ -102,8 +101,8 @@ The lab holds a workshop at the turn of each season, and the winter one is the s
 edition: what did the modeling work actually produce this year, and what should it be
 asked to do next? This time Prof. Hyundon Shin organized it around two reservoir problems
 that look different but are solved with the same toolkit — CO₂ storage in saline
-aquifers, and bitumen recovery from unconventional oil reservoirs — and invited four
-outside speakers to show us the geology and the policy landscape those models live in.
+aquifers, and bitumen recovery from unconventional oil reservoirs — and invited three
+outside speakers to show us the geology those models live in.
 
 <div class="sec-head">
   <div class="sec-num">01</div>
@@ -164,10 +163,6 @@ outside speakers to show us the geology and the policy landscape those models li
     <div class="ag-body">
       <div class="ag-head">Invited speakers</div>
       <div class="talk">
-        <p class="talk-title">Outlook for R&amp;D in the energy and resources sector<span class="talk-kr">에너지자원분야 연구개발 전망</span></p>
-        <div class="talk-who">Dr. Sangkyun Lee<small>Ministry of Trade and Industry (산업부)</small></div>
-      </div>
-      <div class="talk">
         <p class="talk-title">Characterization of reservoir caprocks<span class="talk-kr">저류층 덮개암 특성 분석</span></p>
         <div class="talk-who">Prof. Daesung Lee<small>Dong-A University</small></div>
       </div>
@@ -201,11 +196,6 @@ outside speakers to show us the geology and the policy landscape those models li
 
 <div class="guest-grid">
   <div class="guest">
-    <p class="guest-name">Dr. Sangkyun Lee <span style="font-weight:600;color:#777;font-size:13px;">이상균</span></p>
-    <p class="guest-aff">Ministry of Trade and Industry (산업부)</p>
-    <p class="guest-topic">Where energy-resources R&amp;D funding and priorities are heading</p>
-  </div>
-  <div class="guest">
     <p class="guest-name">Prof. Sanghoon Kwon <span style="font-weight:600;color:#777;font-size:13px;">권상훈</span></p>
     <p class="guest-aff">Yonsei University</p>
     <p class="guest-topic">Seismic interpretation of thrust-related folds — the structural traps our models have to honour</p>
@@ -226,11 +216,10 @@ outside speakers to show us the geology and the policy landscape those models li
 <h4>🪨 Geology first, then the model</h4>
 <p>
 The afternoon was deliberately not about simulation. A storage model is only as good as
-its caprock, its structure and its depositional architecture, and the four talks covered
+its caprock, its structure and its depositional architecture, and the three talks covered
 exactly those three things — seal properties from Prof. Lee of Dong-A, thrust-fold
 geometry from Prof. Kwon, and basin-fill controls in the Ulleung Basin from Prof. Lee of
-Chungbuk — framed by Dr. Lee's view from the ministry of what the national program will
-need from research groups like ours. For students who spend most of the year inside a
+Chungbuk. For students who spend most of the year inside a
 grid, a day of looking at the rock those grids are supposed to represent is the point.
 </p>
 </div>
@@ -250,7 +239,7 @@ sketching the research plan for 2027.
 
 <div class="closing">
 <p>
-Thank you to Dr. Sangkyun Lee, Prof. Sanghoon Kwon, Prof. Daesung Lee and
+Thank you to Prof. Sanghoon Kwon, Prof. Daesung Lee and
 Prof. Hyunsuk Lee for giving us a full afternoon, to Prof. Hyundon Shin for organizing,
 and to every student who presented. See you at the spring workshop. ❄️
 </p>
